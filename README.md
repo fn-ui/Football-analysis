@@ -8,6 +8,7 @@ This project analyzes historical football match data to uncover patterns in matc
 The dataset (results.csv) contains football match results with the following key attributes:
 
 Date of match
+
 Home team
 Away team
 Home score
@@ -15,6 +16,7 @@ Away score
 Country
 
 Tools & Libraries Used
+
 Python
 Pandas
 Matplotlib
