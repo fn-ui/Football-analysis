@@ -50,6 +50,7 @@ Most matches have low goal counts (typically 1–3 goals)
 Some teams consistently dominate in total wins (e.g., Brazil)
 
 How to Run the Project
+
 Open the project folder
 
 Launch the notebook:
